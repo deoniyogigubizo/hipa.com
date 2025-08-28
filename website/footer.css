@@ -1,0 +1,110 @@
+
+
+footer {
+  background-color: #3b1f0e; /* Deep brown */
+  color: #fff;
+  font-family: 'Lato', sans-serif;
+  padding: 40px 0;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #5b3a28;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feature i {
+  font-size: 24px;
+}
+
+.feature h4 {
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.feature p {
+  font-size: 13px;
+  color: #ddd;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 0;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.column h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.column ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.column p {
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.newsletter {
+  display: flex;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  width: 90%;
+  max-width: 300px;
+}
+
+.newsletter input {
+  padding: 10px;
+  border: none;
+  flex: 1;
+}
+
+.newsletter button {
+  background: #3b1f0e;
+  border: none;
+  color: #fff;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  border-top: 1px solid #5b3a28;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.social-icons i {
+  margin-left: 10px;
+  cursor: pointer;
+}
